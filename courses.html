@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Courses</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">E-Learn</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section d-flex align-items-center">
+  <div class="overlay"></div>
+  <div class="container text-center text-white position-relative">
+    <h1 class="display-4 fw-bold">Our Courses</h1>
+    <p class="lead">Choose the right course for your career</p>
+  </div>
+</section>
+
+<!-- COURSES LIST -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="course-card">
+          <img src="images/course1.jpg" alt="Course">
+          <div class="course-content">
+            <h5>Full Stack Web Development</h5>
+            <p>HTML, CSS, JavaScript</p>
+            <div class="course-footer">
+              <span class="price">₹2999</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="course-card">
+          <img src="images/course2.jpg" alt="Course">
+          <div class="course-content">
+            <h5>UI / UX Design</h5>
+            <p>Figma, Prototyping</p>
+            <div class="course-footer">
+              <span class="price">₹1999</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="course-card">
+          <img src="images/course3.jpg" alt="Course">
+          <div class="course-content">
+            <h5>Digital Marketing</h5>
+            <p>SEO, Ads</p>
+            <div class="course-footer">
+              <span class="price">₹2499</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer bg-dark text-white pt-4">
+  <div class="container text-center">
+    <p class="mb-0">© 2026 E-Learn. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

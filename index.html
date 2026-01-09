@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <meta charset="UTF-8">
+  <title>E-Learning Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+
+  
+  
+
+</head>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">E-Learn</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        
+      </div>
+    </div>
+  </nav>
+
+  
+  <!-- HERO SECTION -->
+<section class="hero-section d-flex align-items-center">
+    <div class="overlay"></div>
+    <div class="container text-center text-white position-relative">
+      <h1 class="display-4 fw-bold animate-text">Best Online Learning Platform</h1>
+      <p class="lead animate-text delay-1">Learn Anytime, Anywhere</p>
+      <a href="#" class="btn btn-warning btn-lg animate-text delay-2">Get Started</a>
+    </div>
+  </section>
+  <!-- CATEGORIES SECTION -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Popular Categories</h2>
+      <p class="text-muted">Explore top learning categories</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-3 col-sm-6">
+        <div class="category-card">
+          <h5>Web Development</h5>
+          <p>HTML, CSS, JS</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="category-card">
+          <h5>UI / UX Design</h5>
+          <p>Figma, Design</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="category-card">
+          <h5>Digital Marketing</h5>
+          <p>SEO, Ads</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="category-card">
+          <h5>Data Science</h5>
+          <p>Python, ML</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- COURSES SECTION -->
+<section class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Popular Courses</h2>
+      <p class="text-muted">Choose the best course for you</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="course-card">
+          <img src="images/course1.jpg" alt="Course">
+          <div class="course-content">
+            <h5>Full Stack Web Development</h5>
+            <p>Learn HTML, CSS, JS</p>
+            <div class="course-footer">
+              <span class="price">₹2999</span>
+              <span class="rating">⭐⭐⭐⭐⭐</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="course-card">
+          <img src="images/course2.jpg" alt="Course">
+          <div class="course-content">
+            <h5>UI / UX Design</h5>
+            <p>Figma, Prototyping</p>
+            <div class="course-footer">
+              <span class="price">₹1999</span>
+              <span class="rating">⭐⭐⭐⭐</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="course-card">
+          <img src="images/course3.jpg" alt="Course">
+          <div class="course-content">
+            <h5>Digital Marketing</h5>
+            <p>SEO, Ads, Growth</p>
+            <div class="course-footer">
+              <span class="price">₹2499</span>
+              <span class="rating">⭐⭐⭐⭐⭐</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- INSTRUCTORS SECTION -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Expert Instructors</h2>
+      <p class="text-muted">Meet our professional trainers</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-3 col-sm-6">
+        <div class="team-card">
+          <img src="images/team1.jpg" alt="Instructor">
+          <h5>John Doe</h5>
+          <p>Web Developer</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="team-card">
+          <img src="images/team2.jpg" alt="Instructor">
+          <h5>Sarah Lee</h5>
+          <p>UI/UX Designer</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="team-card">
+          <img src="images/team3.jpg" alt="Instructor">
+          <h5>David Kumar</h5>
+          <p>Data Scientist</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="team-card">
+          <img src="images/team4.jpg" alt="Instructor">
+          <h5>Anita Sharma</h5>
+          <p>Marketing Expert</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- TESTIMONIALS SECTION -->
+<section class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">What Our Students Say</h2>
+      <p class="text-muted">Real feedback from our learners</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>
+            “This platform helped me learn web development easily.
+            The courses are very practical!”
+          </p>
+          <h6>- Arjun</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>
+            “Best online learning experience.
+            The instructors are very friendly.”
+          </p>
+          <h6>- Priya</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>
+            “I got a job after completing courses here.
+            Highly recommended!”
+          </p>
+          <h6>- Karthik</h6>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer class="footer bg-dark text-white pt-5">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">E-Learn</h5>
+        <p>Best online learning platform to improve your skills.</p>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">Home</a></li>
+          <li><a href="#" class="footer-link">About</a></li>
+          <li><a href="#" class="footer-link">Courses</a></li>
+          <li><a href="#" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Contact</h5>
+        <p>Email: info@elearn.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center pb-3">
+      <p class="mb-0">© 2026 E-Learn. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
